@@ -1,0 +1,8 @@
+Welcome to the my-scracth-app-1 wiki!
+this ia s]ss,mgfdygufdgfugudgufuygfudgfhdguygfdgyudhgudfhgdhgdhgidfhgidhigd4gdfydgfdg
+fgdhgudfhguyfd
+dhgdfygudyhgjkd
+gdfydhghyudfhgdfuyghdfg
+gdgiudhiugndiuhguidhigufdgd
+gfndguifdhguifdhiugfhiughiuhguifhdugidf
+gfdnguihduhguifhguidhgiuhughfhgiu
